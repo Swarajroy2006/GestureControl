@@ -76,6 +76,11 @@ GestureFlow/
 └── README.md
 ```
 
+---
+
+## 📸 Live Screenshot
+
+![Live Screenshot](Screenshot.png)
 
 ---
 
@@ -109,6 +114,7 @@ Your support motivates further development and improvements.
 ## 📄 License
 
 This project is open source and available under the MIT License.
+
 
 ---
 
