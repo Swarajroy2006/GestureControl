@@ -43,4 +43,4 @@ It uses **MediaPipe** for hand tracking and **OpenCV** for real-time video proce
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/
+   git clone [https://github.com/your-username/Hand-Gesture-Volume-Brightness-Control](https://github.com/Swarajroy2006/GestureControl).git
